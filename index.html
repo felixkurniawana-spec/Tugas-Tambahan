@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felix Kurniawan Andreas — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+
+<!-- ===== NAV ===== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <span class="logo-bracket">&lt;</span>FK<span class="logo-bracket">/&gt;</span>
+    </div>
+    <div class="nav-links">
+      <a href="#about" class="nav-link"><span class="nav-num">01</span>tentang</a>
+      <a href="#skills" class="nav-link"><span class="nav-num">02</span>keahlian</a>
+      <a href="#education" class="nav-link"><span class="nav-num">03</span>pendidikan</a>
+      <a href="#experience" class="nav-link"><span class="nav-num">04</span>pengalaman</a>
+      <a href="#awards" class="nav-link"><span class="nav-num">05</span>penghargaan</a>
+      <a href="#contact" class="nav-link nav-cta">kontak</a>
+    </div>
+    <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="hero-path">~/felix-kurniawan/about-me</p>
+      <h1 class="hero-title">
+        <span class="line">Felix Kurniawan</span>
+        <span class="line accent">Andreas</span>
+      </h1>
+      <p class="hero-sub">
+        Pelajar Rekayasa Perangkat Lunak, fokus di
+        <span class="tagword" data-words='["Front-End","Back-End","Desain UI","Web Apps"]'>Front-End</span>.
+      </p>
+      <p class="hero-desc">
+        Lebih dari 1 tahun belajar membangun aplikasi web — dari menyusun tampilan
+        sampai menghubungkan logika di baliknya. Saat ini menempuh studi di
+        SMK Cinta Kasih Tzu Chi, Jakarta.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+        <a href="https://github.com/felixkurniawana-spec/Portofolio-.git" target="_blank" rel="noopener" class="btn btn-ghost">
+          Lihat GitHub
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-panel">
+      <div class="window">
+        <div class="window-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <span class="window-name">profile.json</span>
+        </div>
+        <pre class="window-code"><code><span class="tok-punc">{</span>
+  <span class="tok-key">"nama"</span><span class="tok-punc">:</span> <span class="tok-str">"Felix Kurniawan Andreas"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"lokasi"</span><span class="tok-punc">:</span> <span class="tok-str">"Jakarta Barat, ID"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"role"</span><span class="tok-punc">:</span> <span class="tok-str">"Software Engineering Student"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"sekolah"</span><span class="tok-punc">:</span> <span class="tok-str">"SMK Cinta Kasih Tzu Chi"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"pengalaman"</span><span class="tok-punc">:</span> <span class="tok-str">"1+ tahun"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"status"</span><span class="tok-punc">:</span> <span class="tok-str">"open_to_opportunities"</span> <span class="tok-comment">// true</span>
+<span class="tok-punc">}</span></code></pre>
+      </div>
+      <div class="hero-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">PHP</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">Figma</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <span class="section-tag">01 // tentang</span>
+      <h2 class="section-title">Profil Singkat</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          Saya seorang pelajar Rekayasa Perangkat Lunak dengan ketertarikan besar
+          pada pengembangan web, baik dari sisi tampilan (front-end) maupun
+          sisi sistem (back-end). Saya senang mempelajari hal baru, mengerjakan
+          proyek dari awal hingga selesai, dan terbiasa menyusun materi presentasi
+          untuk kelompok.
+        </p>
+        <p>
+          Selain coding, saya juga memiliki ketertarikan pada desain — mulai dari
+          pemilihan warna, pengeditan video, hingga membuat slide presentasi yang
+          rapi dan komunikatif.
+        </p>
+      </div>
+      <div class="about-meta">
+        <div class="meta-row">
+          <span class="meta-label">Lokasi</span>
+          <span class="meta-value">Kapuk, Jakarta Barat, Indonesia</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Telepon</span>
+          <span class="meta-value">+62 813-1918-4373</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Email</span>
+          <span class="meta-value">felixkurniawana@gmail.com</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Non-teknis</span>
+          <span class="meta-value">Cepat beradaptasi, manajemen waktu</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section-alt" id="skills">
+    <div class="section-head">
+      <span class="section-tag">02 // keahlian</span>
+      <h2 class="section-title">Tools &amp; Kemampuan</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <span class="skill-icon">&lt;/&gt;</span>
+          <h3>Pengembangan Web</h3>
+        </div>
+        <ul class="skill-list">
+          <li><span class="dot"></span>HTML &amp; CSS</li>
+          <li><span class="dot"></span>JavaScript</li>
+          <li><span class="dot"></span>PHP</li>
+          <li><span class="dot"></span>MySQL</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <span class="skill-icon">&#9881;</span>
+          <h3>Tools &amp; Deployment</h3>
+        </div>
+        <ul class="skill-list">
+          <li><span class="dot"></span>Visual Studio Code</li>
+          <li><span class="dot"></span>GitHub</li>
+          <li><span class="dot"></span>Vercel</li>
+          <li><span class="dot"></span>XAMPP &amp; MAMP</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <span class="skill-icon">&#9998;</span>
+          <h3>Desain &amp; Konten</h3>
+        </div>
+        <ul class="skill-list">
+          <li><span class="dot"></span>Figma</li>
+          <li><span class="dot"></span>Canva</li>
+          <li><span class="dot"></span>Pengeditan Video (CapCut)</li>
+          <li><span class="dot"></span>Desain Warna &amp; Tata Letak</li>
+        </ul>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-card-head">
+          <span class="skill-icon">&#9733;</span>
+          <h3>Soft Skills</h3>
+        </div>
+        <ul class="skill-list">
+          <li><span class="dot"></span>Cepat beradaptasi</li>
+          <li><span class="dot"></span>Manajemen waktu</li>
+          <li><span class="dot"></span>Kerja sama tim</li>
+          <li><span class="dot"></span>Komunikasi presentasi</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section" id="education">
+    <div class="section-head">
+      <span class="section-tag">03 // pendidikan</span>
+      <h2 class="section-title">Riwayat Pendidikan</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-top">
+            <h3>SMK Cinta Kasih Tzu Chi</h3>
+            <span class="timeline-date">Juli 2025 — Sekarang</span>
+          </div>
+          <p class="timeline-role">Rekayasa Perangkat Lunak</p>
+          <p class="timeline-desc">Jakarta, Indonesia &middot; Nilai: 81</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-top">
+            <h3>SMP Cinta Kasih Tzu Chi</h3>
+            <span class="timeline-date">Juli 2024 — Juni 2025</span>
+          </div>
+          <p class="timeline-role">Pendidikan Menengah Pertama</p>
+          <p class="timeline-desc">Jakarta, Indonesia &middot; Nilai Rata-rata Rapot: 83 &middot; Nilai Ujian Sekolah: 78</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section class="section section-alt" id="experience">
+    <div class="section-head">
+      <span class="section-tag">04 // pengalaman</span>
+      <h2 class="section-title">Pengalaman</h2>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp-card">
+        <header class="exp-head">
+          <h3>SMK Cinta Kasih Tzu Chi</h3>
+          <span class="exp-date">Juni 2025 — Sekarang</span>
+        </header>
+        <p class="exp-role">Pelajar Rekayasa Perangkat Lunak &middot; Jakarta, Indonesia</p>
+        <ul class="exp-list">
+          <li>Mengerjakan beberapa proyek yang diberikan dalam pembelajaran.</li>
+          <li>Mempelajari HTML, CSS, JavaScript, PHP, Vercel, GitHub, MySQL, dan Figma.</li>
+          <li>Membantu membuat materi presentasi (PPT) untuk kelompok.</li>
+        </ul>
+      </article>
+
+      <article class="exp-card">
+        <header class="exp-head">
+          <h3>SMP Cinta Kasih Tzu Chi</h3>
+          <span class="exp-date">Juli 2024 — Juni 2025</span>
+        </header>
+        <p class="exp-role">Pelajar &middot; Jakarta, Indonesia</p>
+        <ul class="exp-list">
+          <li>Membangun hubungan baik dengan teman-teman sekelas.</li>
+          <li>Mengerjakan dan mengumpulkan tugas tepat waktu.</li>
+          <li>Membantu membuat materi presentasi (PPT) untuk kelompok.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== AWARDS ===== -->
+  <section class="section" id="awards">
+    <div class="section-head">
+      <span class="section-tag">05 // penghargaan</span>
+      <h2 class="section-title">Sertifikat &amp; Penghargaan</h2>
+    </div>
+
+    <div class="awards-grid">
+      <div class="award-card">
+        <span class="award-year">2025</span>
+        <h3>Juara 2 Lomba Eco Brain</h3>
+        <p>Sertifikat &amp; penghargaan kompetisi Eco Brain.</p>
+      </div>
+      <div class="award-card">
+        <span class="award-year">2023</span>
+        <h3>Juara 2 Lomba Esport (MLBB)</h3>
+        <p>Sertifikat &amp; penghargaan kompetisi Mobile Legends: Bang Bang.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section-contact" id="contact">
+    <div class="contact-inner">
+      <span class="section-tag">06 // kontak</span>
+      <h2 class="section-title">Mari Terhubung</h2>
+      <p class="contact-desc">
+        Tertarik untuk kolaborasi, magang, atau sekadar ingin bertanya?
+        Jangan ragu untuk menghubungi saya melalui kontak di bawah ini.
+      </p>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:felixkurniawana@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">felixkurniawana@gmail.com</span>
+        </a>
+        <a class="contact-card" href="tel:+6281319184373">
+          <span class="contact-label">Telepon</span>
+          <span class="contact-value">+62 813-1918-4373</span>
+        </a>
+        <a class="contact-card" href="https://github.com/felixkurniawana-spec/Portofolio-.git" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">felixkurniawana-spec</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">Felix Kurniawan</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; 2026 Felix Kurniawan Andreas. Dibangun dengan HTML, CSS &amp; JavaScript.</p>
+  <a href="#top" class="back-top">Kembali ke atas &uarr;</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
